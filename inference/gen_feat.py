@@ -154,9 +154,9 @@ def main_worker(ngpus_per_node, args):
 
             # write feat into files
             for feat, path in zip(_feat, img_paths):
-                fio.write('{} '.format(path))
+                fio.write('{},'.format(path))
                 for e in feat:
-                    fio.write('{} '.format(e))
+                    fio.write('{},'.format(e))
                 fio.write('\n')
     # close
     fio.close()
